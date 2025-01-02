@@ -52,13 +52,8 @@ summary {
 hr {
   margin: 8rem 0 1rem;
 }
+
 input[type="text"] {
   padding: 0.5rem 0.75rem;
   margin-bottom: 0.5rem;
-}
-
-@font-face {
-  font-family: "Roboto";
-  src:
-    url("https://cdn.glitch.global/03356eec-ef87-4b9b-a1bd-c5fe5b6fc957/Roboto-Regular.woff2?v=1734624348114") format("woff2");
 }
